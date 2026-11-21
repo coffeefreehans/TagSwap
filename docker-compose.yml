@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  tagswap:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tagswap-app
+    restart: always
+    ports:
+      - "3000:3000"
+      - "8000:8000"
+    volumes:
+      - ./backend/ai_config.json:/app/backend/ai_config.json
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - AI_PORT=8000
+    networks:
+      - geo-net
+
+networks:
+  geo-net:
+    external: true

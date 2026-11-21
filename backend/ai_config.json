@@ -1,0 +1,17 @@
+{
+  "provider": "custom",
+  "customApiUrl": "https://api.deepseek.com/v1",
+  "customApiKey": "",
+  "customModel": "deepseek-chat",
+  "customPrompt": "Detect the clothing collar tag, erase the old size text, and inpaint the target size matching the tag fabric texture.",
+  "inpaintRadius": 4,
+  "textureFidelity": 100,
+  "pureWhite": true,
+  "geminiApiKey": "",
+  "geminiModel": "gemini-1.5-flash",
+  "openaiApiKey": "",
+  "openaiBaseUrl": "https://api.openai.com/v1",
+  "comfyuiEndpoint": "http://127.0.0.1:8188",
+  "mattingModel": "birefnet",
+  "updatedAt": "2026-11-17T07:02:53.486Z"
+}

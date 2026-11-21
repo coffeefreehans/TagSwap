@@ -1,0 +1,46 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+/build
+/dist
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/outputs/*
+!backend/outputs/.gitkeep
+venv/
+env/
+ENV/
+
+# Temporary & Deploy archives
+*.tar.gz
+*.tar
+*.zip
+
+# Debug and test generated artifacts
+debug_*.png
+test_*.png
+proof_*.png
+
+# Environment variables
+.env
+.env*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
