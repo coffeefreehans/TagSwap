@@ -25,6 +25,9 @@ ENV/
 *.tar.gz
 *.tar
 *.zip
+dist-apk/
+*.apk
+*.jks
 
 # Debug and test generated artifacts
 debug_*.png
