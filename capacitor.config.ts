@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'TagSwap AI',
   webDir: 'public',
   server: {
-    url: 'https://tagswapai.nexscp.com',
+    url: 'https://tagswapai.followaigc.com',
     cleartext: true,
     androidScheme: 'https'
   },
